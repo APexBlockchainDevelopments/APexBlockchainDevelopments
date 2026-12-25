@@ -1,0 +1,54 @@
+# Austin Patkos
+
+Founder of [Apex Technologies](https://apextechnologies.dev). I build software, smart contracts and AWS systems, and I test them the way a real attacker would.
+
+### Main work: Apex Technologies
+
+- **Build:** web apps, SaaS products, smart contracts and AWS backends for clients, plus our own product, [CheerScreen](https://cheerscreen.com), a live photo wall for venue TVs that I designed, built and run on AWS
+- **Break:** penetration tests and smart contract reviews through [Apex Offensive](https://apexoffensive.net), our security practice. In 2026 that included web app and API tests for three clients.
+
+I'm also co-founder and lead engineer at [mWire](https://mwire.co), covering its apps, smart contracts and AWS backend. Reach me on [LinkedIn](https://www.linkedin.com/in/austin-patkos-5578b8184/).
+
+### Selected work
+
+- **[Resolv V2 contracts](https://github.com/resolv-finance/V2-prototype-contracts):** a prototype for reversing stolen token transfers, with disputes decided by an on-chain vote. I was co-founder and CTO, and I wrote every commit. Omniscia audited it, and the [findings and fixes](https://github.com/resolv-finance/V2-prototype-contracts/issues?q=is%3Aissue) are public.
+- **Resolv backend in Rust:** sign-up, email verification, price feeds and transaction lookups, built for AWS Lambda and DynamoDB. I wrote all of the Rust. The code is private.
+- **[Loan marketplace audit](https://github.com/APexBlockchainDevelopments/Decentralized-Loan-Market-Place/blob/main/audit/REPORT.md):** a security review of my own lending contract. It has 11 findings, two of them critical, with working attacks, a fuzz test and Halmos proofs for the fixed version.
+- **[ThetaPlay](https://devpost.com/software/thetaplay):** a game hub on the Theta Network for desktop and mobile, with Unity games, token rewards and an AWS backend. I built it alone, and it earned an Honorable Mention in Theta's 2023 hackathon.
+- **Cyko KO:** two years of client work on Theta. I built a comic site for NFT holders, four Unity games and a token store.
+
+### Track record
+
+- **Bug bounties:** paid reports on HackenProof, including a margin-check bypass on a perpetuals exchange
+- **Bounty triage:** more than 300 reports judged for a security firm, across four smart contract programs
+- **Speaking:** *Balancing Speed and Security in the Age of AI-Generated Code*, [BSidesCache 2026](https://www.bsidescache.org/schedule-1)
+- **Teaching:** more than 50,000 students on Udemy
+
+### Skills
+
+**Smart contracts and DeFi**
+- Solidity audits backed by working exploits: access control, reentrancy, signatures, upgradeable proxies, oracles and rounding
+- DEXs, Uniswap v4 hooks, order books, perpetuals, lending, vaults, staking and stablecoins
+- Formal verification with Halmos, fuzzing and invariant tests with Foundry and Medusa, and custom fuzzers in Rust
+- Bridges, layer 2s, validators and consensus
+- Beyond the EVM: Rust on Stellar and the Internet Computer, Move on Sui
+
+**Applications and AI**
+- Web, API and mobile testing: broken access control, sessions and JWTs, injection, race conditions and business logic
+- LLM apps: prompt injection, jailbreaks, RAG and tool abuse
+- Source code review, including AI-written code
+- OSINT, attack surface mapping and threat modeling
+
+**AWS and infrastructure**
+- Infrastructure as code in Terraform, CDK and CloudFormation
+- Lambda in Rust and Node.js, API Gateway, DynamoDB, S3, CloudFront, Cognito, EventBridge and SES
+- Least-privilege IAM, logging, alerting, log analysis and outage planning
+- Dependency and supply chain monitoring
+
+**Languages and tools**
+- Solidity, Rust, TypeScript, JavaScript, Python and C#, with React, Next.js and Unity
+- Foundry, Halmos, Medusa, Slither, Aderyn, Semgrep and Burp Suite
+
+### Certifications
+
+CompTIA PenTest+ (2026), TCM Practical AI Pentest Associate (2026), CompTIA Security+ (2023), INE eJPT (2021)
