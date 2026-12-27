@@ -21,7 +21,7 @@ I'm also co-founder and lead engineer at [mWire](https://mwire.co), covering its
 
 ### Track record
 
-- **Bug bounties:** paid reports on HackenProof, including a margin-check bypass on a perpetuals exchange
+- **Paid findings:** one Critical and one High on [HackenProof](https://hackenproof.com/hackers/Apex)
 - **Bounty triage:** more than 300 reports judged for a security firm, across four smart contract programs
 - **Speaking:** *Balancing Speed and Security in the Age of AI-Generated Code*, [BSidesCache 2026](https://www.bsidescache.org/schedule-1)
 - **Teaching:** more than 50,000 students on Udemy
