@@ -14,6 +14,8 @@ I'm also co-founder and lead engineer at [mWire](https://mwire.co), covering its
 - **[Resolv V2 contracts](https://github.com/resolv-finance/V2-prototype-contracts):** a prototype for reversing stolen token transfers, with disputes decided by an on-chain vote. I was co-founder and CTO, and I wrote every commit. Omniscia audited it, and the [findings and fixes](https://github.com/resolv-finance/V2-prototype-contracts/issues?q=is%3Aissue) are public.
 - **Resolv backend in Rust:** sign-up, email verification, price feeds and transaction lookups, built for AWS Lambda and DynamoDB. I wrote all of the Rust. The code is private.
 - **[Loan marketplace audit](https://github.com/APexBlockchainDevelopments/Decentralized-Loan-Market-Place/blob/main/audit/REPORT.md):** a security review of my own lending contract. It has 11 findings, two of them critical, with working attacks, a fuzz test and Halmos proofs for the fixed version.
+- **[SecurePay](https://github.com/APexBlockchainDevelopments/secdev-demo):** an AI-built payments API, seven working attacks on it, the fix, and what the fix missed. Code for my BSidesCache 2026 talk.
+- **[secdev-lab](https://github.com/APexBlockchainDevelopments/secdev-lab):** forged Stripe webhooks, a lending oracle in the wrong unit, and an AI code reviewer that listens to the author. Includes attacks, fixes, tests and custom Semgrep rules.
 - **[ThetaPlay](https://devpost.com/software/thetaplay):** a game hub on the Theta Network for desktop and mobile, with Unity games, token rewards and an AWS backend. I built it alone, and it earned an Honorable Mention in Theta's 2023 hackathon.
 - **Cyko KO:** two years of client work on Theta. I built a comic site for NFT holders, four Unity games and a token store.
 
