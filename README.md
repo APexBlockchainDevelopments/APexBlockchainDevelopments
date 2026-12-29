@@ -37,7 +37,7 @@ I'm also co-founder and lead engineer at [mWire](https://mwire.co), covering its
 - DEXs, Uniswap v4 hooks, order books, perpetuals, lending, vaults, staking and stablecoins
 - Formal verification with Halmos, fuzzing and invariant tests with Foundry and Medusa, and custom fuzzers in Rust
 - Bridges, layer 2s, validators and consensus
-- Beyond the EVM: Rust on Stellar and the Internet Computer, Move on Sui
+- Beyond the EVM: Rust on Solana, Stellar and the Internet Computer, Move on Sui
 
 **Applications and AI**
 - Web, API and mobile testing: broken access control, sessions and JWTs, injection, race conditions and business logic
