@@ -24,6 +24,7 @@ I'm also co-founder and lead engineer at [mWire](https://mwire.co), covering its
 - **[SecurePay](https://github.com/APexBlockchainDevelopments/secdev-demo):** an AI-built payments API, seven working attacks on it, the fix, and what the fix missed. Code for my BSidesCache 2026 talk.
 - **[Agent attack lab](https://github.com/APexBlockchainDevelopments/agent-attack-lab) (Python):** seven prompt injection attacks on an AI support agent, the seven rules that stop them, and a search for anything they miss.
 - **[secdev-lab](https://github.com/APexBlockchainDevelopments/secdev-lab):** forged Stripe webhooks, a lending oracle in the wrong unit, and an AI code reviewer that listens to the author. Includes attacks, fixes, tests and custom Semgrep rules.
+- **[0xStudy](https://github.com/APexBlockchainDevelopments/0xStudy):** 280 spot-the-bug questions from public bug reports, audit contests and real exploits, with a validator that refuses unfair questions and a checker for the sources.
 
 **AWS and infrastructure**
 - **[AWS tamper alarm](https://github.com/APexBlockchainDevelopments/aws-tamper-alarm) (TypeScript, Terraform):** mails you when a Lambda function runs something you didn't ship. Tested by attacking it in a simulated AWS account.
