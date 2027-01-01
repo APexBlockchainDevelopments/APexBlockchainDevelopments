@@ -64,7 +64,7 @@ I'm also co-founder and lead engineer at [mWire](https://mwire.co), covering its
 
 **Languages and tools**
 - Solidity, Rust, TypeScript, JavaScript, Python and C#, with React, Next.js and Unity
-- Foundry, Halmos, Medusa, Slither, Aderyn, Semgrep and Burp Suite
+- Foundry, Halmos, Medusa, Slither, Aderyn, Semgrep, Burp Suite and Docker
 
 ### Certifications
 
